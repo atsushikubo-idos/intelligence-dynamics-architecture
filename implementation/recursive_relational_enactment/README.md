@@ -1,4 +1,4 @@
-# IDOS-RRSI v0.24
+# IDOS-RRSI v0.25
 
 Recursive Relational Enactment: A Computational Architecture for Future Updateability among Heterogeneous Intelligences
 
@@ -6,11 +6,15 @@ We propose Recursive Relational Enactment as an IDOS research architecture for h
 
 Research snapshot, not peer-reviewed or production-ready. Extends the IDOS research baseline without replacing it. See PAPER.md, ARCHITECTURE.md, MATHEMATICS.md, EXPERIMENT_REPORT.md and LIMITATIONS.md.
 
+## Conceptual foundations
+
+See [CONCEPTUAL_FOUNDATIONS.md](CONCEPTUAL_FOUNDATIONS.md) for the central research question, mutual enactment of identities and boundaries, recursive revision of enactment mechanisms, endogenous observers, temporal asymmetry, mutable governance and medium-independent structural inquiry.
+
 ## Reproduce
 Python 3.10+; standard library only. From this directory run `python -m unittest discover -s tests`, `python src/model.py`, `python src/verify_structure.py`, and `python src/audit.py`. The model command rewrites runs.csv and summary.csv. `simulator.html` replays embedded trajectories, not live simulation.
 
 ## Release
-Author, license, repository URL and DOI require owner confirmation. No external upload performed.
+Author, license, repository URL and DOI require owner confirmation.
 
 ## Future societal connections
 See [SOCIETAL_APPLICATIONS.md](SOCIETAL_APPLICATIONS.md) for exploratory applications in human–AI collaboration, management, science, multi-agent systems, innovation, healthcare, education, and human–AGI/ASI coexistence. These are hypotheses, not validated applications.
@@ -34,3 +38,6 @@ The mathematical formulations and structural arguments in this research are expl
 Mathematical completion is not a prerequisite for practical exploration. The architecture, computational models and resulting artifacts will be connected to real-world contexts to investigate their practical relevance, limitations and emerging possibilities. Such societal engagement is a future research activity, not an achieved validation result.
 
 Insights and unresolved discrepancies arising from these interactions will inform subsequent revisions of the architecture and mathematical formulations. Practical usefulness and empirical observations do not constitute mathematical proof or establish general mathematical validity.
+
+## Version 0.25
+Conceptual documentation supplement only. The v0.24 computational model, experimental results, figures and paper remain unchanged.
