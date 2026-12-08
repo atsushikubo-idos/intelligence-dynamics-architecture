@@ -1,0 +1,28 @@
+{
+  "successes_out_of_4": {
+    "0": {
+      "shared": 4,
+      "translation": 4,
+      "environment": 4,
+      "blind": 2
+    },
+    "1": {
+      "shared": 4,
+      "translation": 0,
+      "environment": 4,
+      "blind": 2
+    }
+  },
+  "relabeling_successes_out_of_16": {
+    "0": 16,
+    "1": 16
+  },
+  "limitations": [
+    "binary shared feedback fixed",
+    "toggle actions fixed",
+    "shared success criterion fixed",
+    "translation baseline deliberately stale",
+    "relabeling is not structural cognitive change",
+    "no autonomous protocol generation"
+  ]
+}

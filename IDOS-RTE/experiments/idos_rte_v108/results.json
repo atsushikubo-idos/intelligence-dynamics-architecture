@@ -1,0 +1,1570 @@
+[
+  {
+    "order": "AB",
+    "mode": "stable",
+    "condition": "coupled",
+    "final": {
+      "t": 11,
+      "heat": 5,
+      "energy": 11,
+      "waste": 0,
+      "coolant": 11
+    },
+    "trace": [
+      {
+        "t": 0,
+        "heat": 1,
+        "energy": 1,
+        "waste": 0,
+        "coolant": 1
+      },
+      {
+        "t": 1,
+        "heat": 1,
+        "energy": 2,
+        "waste": 0,
+        "coolant": 2
+      },
+      {
+        "t": 2,
+        "heat": 2,
+        "energy": 3,
+        "waste": 0,
+        "coolant": 3
+      },
+      {
+        "t": 3,
+        "heat": 2,
+        "energy": 4,
+        "waste": 0,
+        "coolant": 4
+      },
+      {
+        "t": 4,
+        "heat": 3,
+        "energy": 5,
+        "waste": 0,
+        "coolant": 5
+      },
+      {
+        "t": 5,
+        "heat": 3,
+        "energy": 6,
+        "waste": 0,
+        "coolant": 6
+      },
+      {
+        "t": 6,
+        "heat": 4,
+        "energy": 7,
+        "waste": 0,
+        "coolant": 7
+      },
+      {
+        "t": 7,
+        "heat": 4,
+        "energy": 8,
+        "waste": 0,
+        "coolant": 8
+      },
+      {
+        "t": 8,
+        "heat": 5,
+        "energy": 9,
+        "waste": 0,
+        "coolant": 9
+      },
+      {
+        "t": 9,
+        "heat": 5,
+        "energy": 10,
+        "waste": 0,
+        "coolant": 10
+      },
+      {
+        "t": 10,
+        "heat": 6,
+        "energy": 11,
+        "waste": 0,
+        "coolant": 11
+      },
+      {
+        "t": 11,
+        "heat": 5,
+        "energy": 11,
+        "waste": 0,
+        "coolant": 11
+      }
+    ]
+  },
+  {
+    "order": "AB",
+    "mode": "stable",
+    "condition": "isolated",
+    "final": {
+      "t": 11,
+      "heat": 5,
+      "energy": 0,
+      "waste": 0,
+      "coolant": 0
+    },
+    "trace": [
+      {
+        "t": 0,
+        "heat": 1,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 1,
+        "heat": 1,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 2,
+        "heat": 2,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 3,
+        "heat": 2,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 4,
+        "heat": 3,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 5,
+        "heat": 3,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 6,
+        "heat": 4,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 7,
+        "heat": 4,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 8,
+        "heat": 5,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 9,
+        "heat": 5,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 10,
+        "heat": 6,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 11,
+        "heat": 5,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      }
+    ]
+  },
+  {
+    "order": "AB",
+    "mode": "stable",
+    "condition": "A_absent",
+    "final": {
+      "t": 11,
+      "heat": 0,
+      "energy": 0,
+      "waste": 0,
+      "coolant": 0
+    },
+    "trace": [
+      {
+        "t": 0,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 1,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 2,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 3,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 4,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 5,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 6,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 7,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 8,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 9,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 10,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 11,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      }
+    ]
+  },
+  {
+    "order": "AB",
+    "mode": "stable",
+    "condition": "B_absent",
+    "final": {
+      "t": 11,
+      "heat": 5,
+      "energy": 0,
+      "waste": 11,
+      "coolant": 0
+    },
+    "trace": [
+      {
+        "t": 0,
+        "heat": 1,
+        "energy": 0,
+        "waste": 1,
+        "coolant": 0
+      },
+      {
+        "t": 1,
+        "heat": 1,
+        "energy": 0,
+        "waste": 2,
+        "coolant": 0
+      },
+      {
+        "t": 2,
+        "heat": 2,
+        "energy": 0,
+        "waste": 3,
+        "coolant": 0
+      },
+      {
+        "t": 3,
+        "heat": 2,
+        "energy": 0,
+        "waste": 4,
+        "coolant": 0
+      },
+      {
+        "t": 4,
+        "heat": 3,
+        "energy": 0,
+        "waste": 5,
+        "coolant": 0
+      },
+      {
+        "t": 5,
+        "heat": 3,
+        "energy": 0,
+        "waste": 6,
+        "coolant": 0
+      },
+      {
+        "t": 6,
+        "heat": 4,
+        "energy": 0,
+        "waste": 7,
+        "coolant": 0
+      },
+      {
+        "t": 7,
+        "heat": 4,
+        "energy": 0,
+        "waste": 8,
+        "coolant": 0
+      },
+      {
+        "t": 8,
+        "heat": 5,
+        "energy": 0,
+        "waste": 9,
+        "coolant": 0
+      },
+      {
+        "t": 9,
+        "heat": 5,
+        "energy": 0,
+        "waste": 10,
+        "coolant": 0
+      },
+      {
+        "t": 10,
+        "heat": 6,
+        "energy": 0,
+        "waste": 11,
+        "coolant": 0
+      },
+      {
+        "t": 11,
+        "heat": 5,
+        "energy": 0,
+        "waste": 11,
+        "coolant": 0
+      }
+    ]
+  },
+  {
+    "order": "AB",
+    "mode": "switch",
+    "condition": "coupled",
+    "final": {
+      "t": 11,
+      "heat": 5,
+      "energy": 11,
+      "waste": 0,
+      "coolant": 6
+    },
+    "trace": [
+      {
+        "t": 0,
+        "heat": 1,
+        "energy": 1,
+        "waste": 0,
+        "coolant": 1
+      },
+      {
+        "t": 1,
+        "heat": 1,
+        "energy": 2,
+        "waste": 0,
+        "coolant": 2
+      },
+      {
+        "t": 2,
+        "heat": 2,
+        "energy": 3,
+        "waste": 0,
+        "coolant": 3
+      },
+      {
+        "t": 3,
+        "heat": 2,
+        "energy": 4,
+        "waste": 0,
+        "coolant": 4
+      },
+      {
+        "t": 4,
+        "heat": 3,
+        "energy": 5,
+        "waste": 0,
+        "coolant": 5
+      },
+      {
+        "t": 5,
+        "heat": 3,
+        "energy": 6,
+        "waste": 0,
+        "coolant": 6
+      },
+      {
+        "t": 6,
+        "heat": 4,
+        "energy": 7,
+        "waste": 0,
+        "coolant": 6
+      },
+      {
+        "t": 7,
+        "heat": 4,
+        "energy": 8,
+        "waste": 0,
+        "coolant": 6
+      },
+      {
+        "t": 8,
+        "heat": 5,
+        "energy": 9,
+        "waste": 0,
+        "coolant": 6
+      },
+      {
+        "t": 9,
+        "heat": 5,
+        "energy": 10,
+        "waste": 0,
+        "coolant": 6
+      },
+      {
+        "t": 10,
+        "heat": 6,
+        "energy": 11,
+        "waste": 0,
+        "coolant": 6
+      },
+      {
+        "t": 11,
+        "heat": 5,
+        "energy": 11,
+        "waste": 0,
+        "coolant": 6
+      }
+    ]
+  },
+  {
+    "order": "AB",
+    "mode": "switch",
+    "condition": "isolated",
+    "final": {
+      "t": 11,
+      "heat": 0,
+      "energy": 0,
+      "waste": 0,
+      "coolant": 0
+    },
+    "trace": [
+      {
+        "t": 0,
+        "heat": 1,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 1,
+        "heat": 1,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 2,
+        "heat": 2,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 3,
+        "heat": 2,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 4,
+        "heat": 3,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 5,
+        "heat": 3,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 6,
+        "heat": 3,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 7,
+        "heat": 2,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 8,
+        "heat": 2,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 9,
+        "heat": 1,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 10,
+        "heat": 1,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 11,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      }
+    ]
+  },
+  {
+    "order": "AB",
+    "mode": "switch",
+    "condition": "A_absent",
+    "final": {
+      "t": 11,
+      "heat": 0,
+      "energy": 0,
+      "waste": 0,
+      "coolant": 0
+    },
+    "trace": [
+      {
+        "t": 0,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 1,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 2,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 3,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 4,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 5,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 6,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 7,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 8,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 9,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 10,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 11,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      }
+    ]
+  },
+  {
+    "order": "AB",
+    "mode": "switch",
+    "condition": "B_absent",
+    "final": {
+      "t": 11,
+      "heat": 0,
+      "energy": 0,
+      "waste": 6,
+      "coolant": 0
+    },
+    "trace": [
+      {
+        "t": 0,
+        "heat": 1,
+        "energy": 0,
+        "waste": 1,
+        "coolant": 0
+      },
+      {
+        "t": 1,
+        "heat": 1,
+        "energy": 0,
+        "waste": 2,
+        "coolant": 0
+      },
+      {
+        "t": 2,
+        "heat": 2,
+        "energy": 0,
+        "waste": 3,
+        "coolant": 0
+      },
+      {
+        "t": 3,
+        "heat": 2,
+        "energy": 0,
+        "waste": 4,
+        "coolant": 0
+      },
+      {
+        "t": 4,
+        "heat": 3,
+        "energy": 0,
+        "waste": 5,
+        "coolant": 0
+      },
+      {
+        "t": 5,
+        "heat": 3,
+        "energy": 0,
+        "waste": 6,
+        "coolant": 0
+      },
+      {
+        "t": 6,
+        "heat": 3,
+        "energy": 0,
+        "waste": 6,
+        "coolant": 0
+      },
+      {
+        "t": 7,
+        "heat": 2,
+        "energy": 0,
+        "waste": 6,
+        "coolant": 0
+      },
+      {
+        "t": 8,
+        "heat": 2,
+        "energy": 0,
+        "waste": 6,
+        "coolant": 0
+      },
+      {
+        "t": 9,
+        "heat": 1,
+        "energy": 0,
+        "waste": 6,
+        "coolant": 0
+      },
+      {
+        "t": 10,
+        "heat": 1,
+        "energy": 0,
+        "waste": 6,
+        "coolant": 0
+      },
+      {
+        "t": 11,
+        "heat": 0,
+        "energy": 0,
+        "waste": 6,
+        "coolant": 0
+      }
+    ]
+  },
+  {
+    "order": "BA",
+    "mode": "stable",
+    "condition": "coupled",
+    "final": {
+      "t": 11,
+      "heat": 5,
+      "energy": 11,
+      "waste": 0,
+      "coolant": 11
+    },
+    "trace": [
+      {
+        "t": 0,
+        "heat": 1,
+        "energy": 0,
+        "waste": 1,
+        "coolant": 0
+      },
+      {
+        "t": 1,
+        "heat": 1,
+        "energy": 1,
+        "waste": 1,
+        "coolant": 1
+      },
+      {
+        "t": 2,
+        "heat": 2,
+        "energy": 2,
+        "waste": 1,
+        "coolant": 2
+      },
+      {
+        "t": 3,
+        "heat": 2,
+        "energy": 3,
+        "waste": 1,
+        "coolant": 3
+      },
+      {
+        "t": 4,
+        "heat": 3,
+        "energy": 4,
+        "waste": 1,
+        "coolant": 4
+      },
+      {
+        "t": 5,
+        "heat": 3,
+        "energy": 5,
+        "waste": 1,
+        "coolant": 5
+      },
+      {
+        "t": 6,
+        "heat": 4,
+        "energy": 6,
+        "waste": 1,
+        "coolant": 6
+      },
+      {
+        "t": 7,
+        "heat": 4,
+        "energy": 7,
+        "waste": 1,
+        "coolant": 7
+      },
+      {
+        "t": 8,
+        "heat": 5,
+        "energy": 8,
+        "waste": 1,
+        "coolant": 8
+      },
+      {
+        "t": 9,
+        "heat": 5,
+        "energy": 9,
+        "waste": 1,
+        "coolant": 9
+      },
+      {
+        "t": 10,
+        "heat": 6,
+        "energy": 10,
+        "waste": 1,
+        "coolant": 10
+      },
+      {
+        "t": 11,
+        "heat": 5,
+        "energy": 11,
+        "waste": 0,
+        "coolant": 11
+      }
+    ]
+  },
+  {
+    "order": "BA",
+    "mode": "stable",
+    "condition": "isolated",
+    "final": {
+      "t": 11,
+      "heat": 5,
+      "energy": 0,
+      "waste": 0,
+      "coolant": 0
+    },
+    "trace": [
+      {
+        "t": 0,
+        "heat": 1,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 1,
+        "heat": 1,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 2,
+        "heat": 2,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 3,
+        "heat": 2,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 4,
+        "heat": 3,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 5,
+        "heat": 3,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 6,
+        "heat": 4,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 7,
+        "heat": 4,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 8,
+        "heat": 5,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 9,
+        "heat": 5,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 10,
+        "heat": 6,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 11,
+        "heat": 5,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      }
+    ]
+  },
+  {
+    "order": "BA",
+    "mode": "stable",
+    "condition": "A_absent",
+    "final": {
+      "t": 11,
+      "heat": 0,
+      "energy": 0,
+      "waste": 0,
+      "coolant": 0
+    },
+    "trace": [
+      {
+        "t": 0,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 1,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 2,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 3,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 4,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 5,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 6,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 7,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 8,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 9,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 10,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 11,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      }
+    ]
+  },
+  {
+    "order": "BA",
+    "mode": "stable",
+    "condition": "B_absent",
+    "final": {
+      "t": 11,
+      "heat": 5,
+      "energy": 0,
+      "waste": 11,
+      "coolant": 0
+    },
+    "trace": [
+      {
+        "t": 0,
+        "heat": 1,
+        "energy": 0,
+        "waste": 1,
+        "coolant": 0
+      },
+      {
+        "t": 1,
+        "heat": 1,
+        "energy": 0,
+        "waste": 2,
+        "coolant": 0
+      },
+      {
+        "t": 2,
+        "heat": 2,
+        "energy": 0,
+        "waste": 3,
+        "coolant": 0
+      },
+      {
+        "t": 3,
+        "heat": 2,
+        "energy": 0,
+        "waste": 4,
+        "coolant": 0
+      },
+      {
+        "t": 4,
+        "heat": 3,
+        "energy": 0,
+        "waste": 5,
+        "coolant": 0
+      },
+      {
+        "t": 5,
+        "heat": 3,
+        "energy": 0,
+        "waste": 6,
+        "coolant": 0
+      },
+      {
+        "t": 6,
+        "heat": 4,
+        "energy": 0,
+        "waste": 7,
+        "coolant": 0
+      },
+      {
+        "t": 7,
+        "heat": 4,
+        "energy": 0,
+        "waste": 8,
+        "coolant": 0
+      },
+      {
+        "t": 8,
+        "heat": 5,
+        "energy": 0,
+        "waste": 9,
+        "coolant": 0
+      },
+      {
+        "t": 9,
+        "heat": 5,
+        "energy": 0,
+        "waste": 10,
+        "coolant": 0
+      },
+      {
+        "t": 10,
+        "heat": 6,
+        "energy": 0,
+        "waste": 11,
+        "coolant": 0
+      },
+      {
+        "t": 11,
+        "heat": 5,
+        "energy": 0,
+        "waste": 11,
+        "coolant": 0
+      }
+    ]
+  },
+  {
+    "order": "BA",
+    "mode": "switch",
+    "condition": "coupled",
+    "final": {
+      "t": 11,
+      "heat": 5,
+      "energy": 11,
+      "waste": 0,
+      "coolant": 6
+    },
+    "trace": [
+      {
+        "t": 0,
+        "heat": 1,
+        "energy": 0,
+        "waste": 1,
+        "coolant": 0
+      },
+      {
+        "t": 1,
+        "heat": 1,
+        "energy": 1,
+        "waste": 1,
+        "coolant": 1
+      },
+      {
+        "t": 2,
+        "heat": 2,
+        "energy": 2,
+        "waste": 1,
+        "coolant": 2
+      },
+      {
+        "t": 3,
+        "heat": 2,
+        "energy": 3,
+        "waste": 1,
+        "coolant": 3
+      },
+      {
+        "t": 4,
+        "heat": 3,
+        "energy": 4,
+        "waste": 1,
+        "coolant": 4
+      },
+      {
+        "t": 5,
+        "heat": 3,
+        "energy": 5,
+        "waste": 1,
+        "coolant": 5
+      },
+      {
+        "t": 6,
+        "heat": 4,
+        "energy": 6,
+        "waste": 1,
+        "coolant": 5
+      },
+      {
+        "t": 7,
+        "heat": 4,
+        "energy": 7,
+        "waste": 1,
+        "coolant": 5
+      },
+      {
+        "t": 8,
+        "heat": 5,
+        "energy": 8,
+        "waste": 1,
+        "coolant": 5
+      },
+      {
+        "t": 9,
+        "heat": 5,
+        "energy": 9,
+        "waste": 1,
+        "coolant": 5
+      },
+      {
+        "t": 10,
+        "heat": 6,
+        "energy": 10,
+        "waste": 1,
+        "coolant": 5
+      },
+      {
+        "t": 11,
+        "heat": 5,
+        "energy": 11,
+        "waste": 0,
+        "coolant": 6
+      }
+    ]
+  },
+  {
+    "order": "BA",
+    "mode": "switch",
+    "condition": "isolated",
+    "final": {
+      "t": 11,
+      "heat": 0,
+      "energy": 0,
+      "waste": 0,
+      "coolant": 0
+    },
+    "trace": [
+      {
+        "t": 0,
+        "heat": 1,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 1,
+        "heat": 1,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 2,
+        "heat": 2,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 3,
+        "heat": 2,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 4,
+        "heat": 3,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 5,
+        "heat": 3,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 6,
+        "heat": 3,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 7,
+        "heat": 2,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 8,
+        "heat": 2,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 9,
+        "heat": 1,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 10,
+        "heat": 1,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 11,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      }
+    ]
+  },
+  {
+    "order": "BA",
+    "mode": "switch",
+    "condition": "A_absent",
+    "final": {
+      "t": 11,
+      "heat": 0,
+      "energy": 0,
+      "waste": 0,
+      "coolant": 0
+    },
+    "trace": [
+      {
+        "t": 0,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 1,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 2,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 3,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 4,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 5,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 6,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 7,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 8,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 9,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 10,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      },
+      {
+        "t": 11,
+        "heat": 0,
+        "energy": 0,
+        "waste": 0,
+        "coolant": 0
+      }
+    ]
+  },
+  {
+    "order": "BA",
+    "mode": "switch",
+    "condition": "B_absent",
+    "final": {
+      "t": 11,
+      "heat": 0,
+      "energy": 0,
+      "waste": 6,
+      "coolant": 0
+    },
+    "trace": [
+      {
+        "t": 0,
+        "heat": 1,
+        "energy": 0,
+        "waste": 1,
+        "coolant": 0
+      },
+      {
+        "t": 1,
+        "heat": 1,
+        "energy": 0,
+        "waste": 2,
+        "coolant": 0
+      },
+      {
+        "t": 2,
+        "heat": 2,
+        "energy": 0,
+        "waste": 3,
+        "coolant": 0
+      },
+      {
+        "t": 3,
+        "heat": 2,
+        "energy": 0,
+        "waste": 4,
+        "coolant": 0
+      },
+      {
+        "t": 4,
+        "heat": 3,
+        "energy": 0,
+        "waste": 5,
+        "coolant": 0
+      },
+      {
+        "t": 5,
+        "heat": 3,
+        "energy": 0,
+        "waste": 6,
+        "coolant": 0
+      },
+      {
+        "t": 6,
+        "heat": 3,
+        "energy": 0,
+        "waste": 6,
+        "coolant": 0
+      },
+      {
+        "t": 7,
+        "heat": 2,
+        "energy": 0,
+        "waste": 6,
+        "coolant": 0
+      },
+      {
+        "t": 8,
+        "heat": 2,
+        "energy": 0,
+        "waste": 6,
+        "coolant": 0
+      },
+      {
+        "t": 9,
+        "heat": 1,
+        "energy": 0,
+        "waste": 6,
+        "coolant": 0
+      },
+      {
+        "t": 10,
+        "heat": 1,
+        "energy": 0,
+        "waste": 6,
+        "coolant": 0
+      },
+      {
+        "t": 11,
+        "heat": 0,
+        "energy": 0,
+        "waste": 6,
+        "coolant": 0
+      }
+    ]
+  }
+]

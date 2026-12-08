@@ -1,0 +1,73 @@
+{
+  "fixed": {
+    "capabilities": 4,
+    "long_capability": false
+  },
+  "one_level": {
+    "capabilities": 7,
+    "long_capability": false,
+    "rounds": [
+      [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    ]
+  },
+  "recursive": {
+    "capabilities": 10,
+    "long_capability": true,
+    "rounds": [
+      [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    ]
+  },
+  "missing_link": {
+    "capabilities": 4,
+    "long_capability": false,
+    "rounds": [
+      [
+        [
+          2,
+          4
+        ]
+      ]
+    ]
+  },
+  "subset_checks": 16
+}

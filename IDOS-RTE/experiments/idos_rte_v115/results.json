@@ -1,0 +1,4322 @@
+[
+  {
+    "stock": 4,
+    "wear": false,
+    "order": "AB",
+    "b_present": false,
+    "deposits": 4,
+    "moves": 0,
+    "remaining": 0,
+    "spent": 0,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 3,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 1,
+        "moves": 0
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 2,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 2,
+        "moves": 0
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 1,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 3,
+        "moves": 0
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      }
+    ]
+  },
+  {
+    "stock": 4,
+    "wear": false,
+    "order": "AB",
+    "b_present": true,
+    "deposits": 4,
+    "moves": 12,
+    "remaining": 0,
+    "spent": 0,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 3,
+        "spent": 0,
+        "pos": 1,
+        "deposits": 1,
+        "moves": 1
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 2,
+        "spent": 0,
+        "pos": 2,
+        "deposits": 2,
+        "moves": 2
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 1,
+        "spent": 0,
+        "pos": 3,
+        "deposits": 3,
+        "moves": 3
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 4
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 1,
+        "deposits": 4,
+        "moves": 5
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 6
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 3,
+        "deposits": 4,
+        "moves": 7
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 8
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 1,
+        "deposits": 4,
+        "moves": 9
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 10
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 3,
+        "deposits": 4,
+        "moves": 11
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 12
+      }
+    ]
+  },
+  {
+    "stock": 4,
+    "wear": false,
+    "order": "BA",
+    "b_present": false,
+    "deposits": 4,
+    "moves": 0,
+    "remaining": 0,
+    "spent": 0,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 3,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 1,
+        "moves": 0
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 2,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 2,
+        "moves": 0
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 1,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 3,
+        "moves": 0
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      }
+    ]
+  },
+  {
+    "stock": 4,
+    "wear": false,
+    "order": "BA",
+    "b_present": true,
+    "deposits": 4,
+    "moves": 11,
+    "remaining": 0,
+    "spent": 0,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 3,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 1,
+        "moves": 0
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 2,
+        "spent": 0,
+        "pos": 1,
+        "deposits": 2,
+        "moves": 1
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 1,
+        "spent": 0,
+        "pos": 2,
+        "deposits": 3,
+        "moves": 2
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 3,
+        "deposits": 4,
+        "moves": 3
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 4
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 1,
+        "deposits": 4,
+        "moves": 5
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 6
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 3,
+        "deposits": 4,
+        "moves": 7
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 8
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 1,
+        "deposits": 4,
+        "moves": 9
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 10
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 3,
+        "deposits": 4,
+        "moves": 11
+      }
+    ]
+  },
+  {
+    "stock": 4,
+    "wear": true,
+    "order": "AB",
+    "b_present": false,
+    "deposits": 4,
+    "moves": 0,
+    "remaining": 0,
+    "spent": 0,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 3,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 1,
+        "moves": 0
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 2,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 2,
+        "moves": 0
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 1,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 3,
+        "moves": 0
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      }
+    ]
+  },
+  {
+    "stock": 4,
+    "wear": true,
+    "order": "AB",
+    "b_present": true,
+    "deposits": 4,
+    "moves": 2,
+    "remaining": 0,
+    "spent": 2,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "stock": 3,
+        "spent": 1,
+        "pos": 1,
+        "deposits": 1,
+        "moves": 1
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 2,
+        "spent": 1,
+        "pos": 1,
+        "deposits": 2,
+        "moves": 1
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 1,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 3,
+        "moves": 2
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      }
+    ]
+  },
+  {
+    "stock": 4,
+    "wear": true,
+    "order": "BA",
+    "b_present": false,
+    "deposits": 4,
+    "moves": 0,
+    "remaining": 0,
+    "spent": 0,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 3,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 1,
+        "moves": 0
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 2,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 2,
+        "moves": 0
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 1,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 3,
+        "moves": 0
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      }
+    ]
+  },
+  {
+    "stock": 4,
+    "wear": true,
+    "order": "BA",
+    "b_present": true,
+    "deposits": 4,
+    "moves": 2,
+    "remaining": 0,
+    "spent": 2,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 3,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 1,
+        "moves": 0
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 2,
+        "spent": 1,
+        "pos": 1,
+        "deposits": 2,
+        "moves": 1
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 1,
+        "spent": 1,
+        "pos": 1,
+        "deposits": 3,
+        "moves": 1
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      }
+    ]
+  },
+  {
+    "stock": 8,
+    "wear": false,
+    "order": "AB",
+    "b_present": false,
+    "deposits": 4,
+    "moves": 0,
+    "remaining": 4,
+    "spent": 0,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 7,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 1,
+        "moves": 0
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 6,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 2,
+        "moves": 0
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 5,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 3,
+        "moves": 0
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      }
+    ]
+  },
+  {
+    "stock": 8,
+    "wear": false,
+    "order": "AB",
+    "b_present": true,
+    "deposits": 4,
+    "moves": 12,
+    "remaining": 4,
+    "spent": 0,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 7,
+        "spent": 0,
+        "pos": 1,
+        "deposits": 1,
+        "moves": 1
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 6,
+        "spent": 0,
+        "pos": 2,
+        "deposits": 2,
+        "moves": 2
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 5,
+        "spent": 0,
+        "pos": 3,
+        "deposits": 3,
+        "moves": 3
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 4
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 1,
+        "deposits": 4,
+        "moves": 5
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 6
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 3,
+        "deposits": 4,
+        "moves": 7
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 8
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 1,
+        "deposits": 4,
+        "moves": 9
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 10
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 3,
+        "deposits": 4,
+        "moves": 11
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 12
+      }
+    ]
+  },
+  {
+    "stock": 8,
+    "wear": false,
+    "order": "BA",
+    "b_present": false,
+    "deposits": 4,
+    "moves": 0,
+    "remaining": 4,
+    "spent": 0,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 7,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 1,
+        "moves": 0
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 6,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 2,
+        "moves": 0
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 5,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 3,
+        "moves": 0
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      }
+    ]
+  },
+  {
+    "stock": 8,
+    "wear": false,
+    "order": "BA",
+    "b_present": true,
+    "deposits": 4,
+    "moves": 11,
+    "remaining": 4,
+    "spent": 0,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 7,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 1,
+        "moves": 0
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 6,
+        "spent": 0,
+        "pos": 1,
+        "deposits": 2,
+        "moves": 1
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 5,
+        "spent": 0,
+        "pos": 2,
+        "deposits": 3,
+        "moves": 2
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 3,
+        "deposits": 4,
+        "moves": 3
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 4
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 1,
+        "deposits": 4,
+        "moves": 5
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 6
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 3,
+        "deposits": 4,
+        "moves": 7
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 8
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 1,
+        "deposits": 4,
+        "moves": 9
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 10
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 3,
+        "deposits": 4,
+        "moves": 11
+      }
+    ]
+  },
+  {
+    "stock": 8,
+    "wear": true,
+    "order": "AB",
+    "b_present": false,
+    "deposits": 4,
+    "moves": 0,
+    "remaining": 4,
+    "spent": 0,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 7,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 1,
+        "moves": 0
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 6,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 2,
+        "moves": 0
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 5,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 3,
+        "moves": 0
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      }
+    ]
+  },
+  {
+    "stock": 8,
+    "wear": true,
+    "order": "AB",
+    "b_present": true,
+    "deposits": 8,
+    "moves": 8,
+    "remaining": 0,
+    "spent": 8,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "stock": 7,
+        "spent": 1,
+        "pos": 1,
+        "deposits": 1,
+        "moves": 1
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 6,
+        "spent": 1,
+        "pos": 1,
+        "deposits": 2,
+        "moves": 1
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 5,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 3,
+        "moves": 2
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 4,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 3,
+        "spent": 3,
+        "pos": 3,
+        "deposits": 5,
+        "moves": 3
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 2,
+        "spent": 3,
+        "pos": 3,
+        "deposits": 6,
+        "moves": 3
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 1,
+        "spent": 4,
+        "pos": 0,
+        "deposits": 7,
+        "moves": 4
+      },
+      {
+        "t": 7,
+        "sites": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 5,
+        "pos": 1,
+        "deposits": 8,
+        "moves": 5
+      },
+      {
+        "t": 8,
+        "sites": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 6,
+        "pos": 2,
+        "deposits": 8,
+        "moves": 6
+      },
+      {
+        "t": 9,
+        "sites": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "stock": 0,
+        "spent": 7,
+        "pos": 3,
+        "deposits": 8,
+        "moves": 7
+      },
+      {
+        "t": 10,
+        "sites": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 8,
+        "pos": 0,
+        "deposits": 8,
+        "moves": 8
+      },
+      {
+        "t": 11,
+        "sites": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 8,
+        "pos": 0,
+        "deposits": 8,
+        "moves": 8
+      }
+    ]
+  },
+  {
+    "stock": 8,
+    "wear": true,
+    "order": "BA",
+    "b_present": false,
+    "deposits": 4,
+    "moves": 0,
+    "remaining": 4,
+    "spent": 0,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 7,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 1,
+        "moves": 0
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 6,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 2,
+        "moves": 0
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 5,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 3,
+        "moves": 0
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      }
+    ]
+  },
+  {
+    "stock": 8,
+    "wear": true,
+    "order": "BA",
+    "b_present": true,
+    "deposits": 8,
+    "moves": 8,
+    "remaining": 0,
+    "spent": 8,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 7,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 1,
+        "moves": 0
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 6,
+        "spent": 1,
+        "pos": 1,
+        "deposits": 2,
+        "moves": 1
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 5,
+        "spent": 1,
+        "pos": 1,
+        "deposits": 3,
+        "moves": 1
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 4,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 3,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 5,
+        "moves": 2
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 2,
+        "spent": 3,
+        "pos": 3,
+        "deposits": 6,
+        "moves": 3
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 1,
+        "spent": 3,
+        "pos": 3,
+        "deposits": 7,
+        "moves": 3
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 4,
+        "pos": 0,
+        "deposits": 8,
+        "moves": 4
+      },
+      {
+        "t": 8,
+        "sites": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 5,
+        "pos": 1,
+        "deposits": 8,
+        "moves": 5
+      },
+      {
+        "t": 9,
+        "sites": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 6,
+        "pos": 2,
+        "deposits": 8,
+        "moves": 6
+      },
+      {
+        "t": 10,
+        "sites": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "stock": 0,
+        "spent": 7,
+        "pos": 3,
+        "deposits": 8,
+        "moves": 7
+      },
+      {
+        "t": 11,
+        "sites": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "stock": 0,
+        "spent": 8,
+        "pos": 0,
+        "deposits": 8,
+        "moves": 8
+      }
+    ]
+  },
+  {
+    "stock": 12,
+    "wear": false,
+    "order": "AB",
+    "b_present": false,
+    "deposits": 4,
+    "moves": 0,
+    "remaining": 8,
+    "spent": 0,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 11,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 1,
+        "moves": 0
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 10,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 2,
+        "moves": 0
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 9,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 3,
+        "moves": 0
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      }
+    ]
+  },
+  {
+    "stock": 12,
+    "wear": false,
+    "order": "AB",
+    "b_present": true,
+    "deposits": 4,
+    "moves": 12,
+    "remaining": 8,
+    "spent": 0,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 11,
+        "spent": 0,
+        "pos": 1,
+        "deposits": 1,
+        "moves": 1
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 10,
+        "spent": 0,
+        "pos": 2,
+        "deposits": 2,
+        "moves": 2
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 9,
+        "spent": 0,
+        "pos": 3,
+        "deposits": 3,
+        "moves": 3
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 4
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 1,
+        "deposits": 4,
+        "moves": 5
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 6
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 3,
+        "deposits": 4,
+        "moves": 7
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 8
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 1,
+        "deposits": 4,
+        "moves": 9
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 10
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 3,
+        "deposits": 4,
+        "moves": 11
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 12
+      }
+    ]
+  },
+  {
+    "stock": 12,
+    "wear": false,
+    "order": "BA",
+    "b_present": false,
+    "deposits": 4,
+    "moves": 0,
+    "remaining": 8,
+    "spent": 0,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 11,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 1,
+        "moves": 0
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 10,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 2,
+        "moves": 0
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 9,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 3,
+        "moves": 0
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      }
+    ]
+  },
+  {
+    "stock": 12,
+    "wear": false,
+    "order": "BA",
+    "b_present": true,
+    "deposits": 4,
+    "moves": 11,
+    "remaining": 8,
+    "spent": 0,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 11,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 1,
+        "moves": 0
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 10,
+        "spent": 0,
+        "pos": 1,
+        "deposits": 2,
+        "moves": 1
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 9,
+        "spent": 0,
+        "pos": 2,
+        "deposits": 3,
+        "moves": 2
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 3,
+        "deposits": 4,
+        "moves": 3
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 4
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 1,
+        "deposits": 4,
+        "moves": 5
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 6
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 3,
+        "deposits": 4,
+        "moves": 7
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 8
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 1,
+        "deposits": 4,
+        "moves": 9
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 10
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 3,
+        "deposits": 4,
+        "moves": 11
+      }
+    ]
+  },
+  {
+    "stock": 12,
+    "wear": true,
+    "order": "AB",
+    "b_present": false,
+    "deposits": 4,
+    "moves": 0,
+    "remaining": 8,
+    "spent": 0,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 11,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 1,
+        "moves": 0
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 10,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 2,
+        "moves": 0
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 9,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 3,
+        "moves": 0
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      }
+    ]
+  },
+  {
+    "stock": 12,
+    "wear": true,
+    "order": "AB",
+    "b_present": true,
+    "deposits": 12,
+    "moves": 9,
+    "remaining": 0,
+    "spent": 9,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "stock": 11,
+        "spent": 1,
+        "pos": 1,
+        "deposits": 1,
+        "moves": 1
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 10,
+        "spent": 1,
+        "pos": 1,
+        "deposits": 2,
+        "moves": 1
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 9,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 3,
+        "moves": 2
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 8,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 7,
+        "spent": 3,
+        "pos": 3,
+        "deposits": 5,
+        "moves": 3
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 6,
+        "spent": 3,
+        "pos": 3,
+        "deposits": 6,
+        "moves": 3
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 5,
+        "spent": 4,
+        "pos": 0,
+        "deposits": 7,
+        "moves": 4
+      },
+      {
+        "t": 7,
+        "sites": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 5,
+        "pos": 1,
+        "deposits": 8,
+        "moves": 5
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "stock": 3,
+        "spent": 6,
+        "pos": 2,
+        "deposits": 9,
+        "moves": 6
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "stock": 2,
+        "spent": 7,
+        "pos": 3,
+        "deposits": 10,
+        "moves": 7
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 1,
+        "spent": 8,
+        "pos": 0,
+        "deposits": 11,
+        "moves": 8
+      },
+      {
+        "t": 11,
+        "sites": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 9,
+        "pos": 1,
+        "deposits": 12,
+        "moves": 9
+      }
+    ]
+  },
+  {
+    "stock": 12,
+    "wear": true,
+    "order": "BA",
+    "b_present": false,
+    "deposits": 4,
+    "moves": 0,
+    "remaining": 8,
+    "spent": 0,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 11,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 1,
+        "moves": 0
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 10,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 2,
+        "moves": 0
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 9,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 3,
+        "moves": 0
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 8,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 4,
+        "moves": 0
+      }
+    ]
+  },
+  {
+    "stock": 12,
+    "wear": true,
+    "order": "BA",
+    "b_present": true,
+    "deposits": 12,
+    "moves": 8,
+    "remaining": 0,
+    "spent": 8,
+    "trace": [
+      {
+        "t": 0,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 11,
+        "spent": 0,
+        "pos": 0,
+        "deposits": 1,
+        "moves": 0
+      },
+      {
+        "t": 1,
+        "sites": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "stock": 10,
+        "spent": 1,
+        "pos": 1,
+        "deposits": 2,
+        "moves": 1
+      },
+      {
+        "t": 2,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 9,
+        "spent": 1,
+        "pos": 1,
+        "deposits": 3,
+        "moves": 1
+      },
+      {
+        "t": 3,
+        "sites": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "stock": 8,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 4,
+        "moves": 2
+      },
+      {
+        "t": 4,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 7,
+        "spent": 2,
+        "pos": 2,
+        "deposits": 5,
+        "moves": 2
+      },
+      {
+        "t": 5,
+        "sites": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "stock": 6,
+        "spent": 3,
+        "pos": 3,
+        "deposits": 6,
+        "moves": 3
+      },
+      {
+        "t": 6,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 5,
+        "spent": 3,
+        "pos": 3,
+        "deposits": 7,
+        "moves": 3
+      },
+      {
+        "t": 7,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 4,
+        "spent": 4,
+        "pos": 0,
+        "deposits": 8,
+        "moves": 4
+      },
+      {
+        "t": 8,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 3,
+        "spent": 5,
+        "pos": 1,
+        "deposits": 9,
+        "moves": 5
+      },
+      {
+        "t": 9,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 2,
+        "spent": 6,
+        "pos": 2,
+        "deposits": 10,
+        "moves": 6
+      },
+      {
+        "t": 10,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 1,
+        "spent": 7,
+        "pos": 3,
+        "deposits": 11,
+        "moves": 7
+      },
+      {
+        "t": 11,
+        "sites": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "stock": 0,
+        "spent": 8,
+        "pos": 0,
+        "deposits": 12,
+        "moves": 8
+      }
+    ]
+  }
+]

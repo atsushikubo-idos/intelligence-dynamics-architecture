@@ -1,0 +1,53 @@
+{
+  "capacity": [
+    {
+      "length": 1,
+      "observer": "last_only",
+      "distinct": 2,
+      "accuracy_four": 0.5,
+      "accuracy_eight": 0.25
+    },
+    {
+      "length": 1,
+      "observer": "history",
+      "distinct": 2,
+      "accuracy_four": 0.5,
+      "accuracy_eight": 0.25
+    },
+    {
+      "length": 2,
+      "observer": "last_only",
+      "distinct": 2,
+      "accuracy_four": 0.5,
+      "accuracy_eight": 0.25
+    },
+    {
+      "length": 2,
+      "observer": "history",
+      "distinct": 4,
+      "accuracy_four": 1.0,
+      "accuracy_eight": 0.5
+    },
+    {
+      "length": 3,
+      "observer": "last_only",
+      "distinct": 2,
+      "accuracy_four": 0.5,
+      "accuracy_eight": 0.25
+    },
+    {
+      "length": 3,
+      "observer": "history",
+      "distinct": 8,
+      "accuracy_four": 1.0,
+      "accuracy_eight": 1.0
+    }
+  ],
+  "codebook_orders_verified": 24,
+  "limitations": [
+    "Binary alphabet and time segmentation fixed",
+    "Target-specific feedback supplied by designer",
+    "History observer and composition operator predefined",
+    "No autonomous invention of observation or composition rules"
+  ]
+}

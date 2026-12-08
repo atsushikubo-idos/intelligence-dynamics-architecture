@@ -1,0 +1,10305 @@
+{
+  "build=False,recycle=False,compose=False": {
+    "means": {
+      "success": 0.0,
+      "distinct": 0.0,
+      "composite": 0.0
+    },
+    "any_composite": 0,
+    "runs": [
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      }
+    ]
+  },
+  "build=False,recycle=False,compose=True": {
+    "means": {
+      "success": 0.0,
+      "distinct": 0.0,
+      "composite": 0.0
+    },
+    "any_composite": 0,
+    "runs": [
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      }
+    ]
+  },
+  "build=False,recycle=True,compose=False": {
+    "means": {
+      "success": 0.0,
+      "distinct": 0.0,
+      "composite": 0.0
+    },
+    "any_composite": 0,
+    "runs": [
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      }
+    ]
+  },
+  "build=False,recycle=True,compose=True": {
+    "means": {
+      "success": 0.0,
+      "distinct": 0.0,
+      "composite": 0.0
+    },
+    "any_composite": 0,
+    "runs": [
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      }
+    ]
+  },
+  "build=True,recycle=False,compose=False": {
+    "means": {
+      "success": 1.08,
+      "distinct": 0.27,
+      "composite": 0.0
+    },
+    "any_composite": 0,
+    "runs": [
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            66,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            67,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            68,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            69,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            78,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            79,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            80,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            81,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            16,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            17,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            18,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            19,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            12,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            14,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            15,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            35,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            36,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            37,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            38,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            36,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            37,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            38,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            39,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            12,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            30,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            31,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            32,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            33,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            51,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            52,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            53,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            54,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            3,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            4,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            5,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            6,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            3,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            4,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            5,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            6,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            66,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            67,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            68,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            69,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            7,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            8,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            12,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            6,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            7,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            8,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            7,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            8,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            33,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            34,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            35,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            36,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            26,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            27,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            28,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            29,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            33,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            34,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            35,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            36,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            8,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            12,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            14,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            15,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            16,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            72,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            73,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            74,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            75,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            38,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            39,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            40,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            41,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            61,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            62,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            63,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            64,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            39,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            40,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            41,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            42,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            14,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            15,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            16,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      }
+    ]
+  },
+  "build=True,recycle=False,compose=True": {
+    "means": {
+      "success": 2.24,
+      "distinct": 0.56,
+      "composite": 1.16
+    },
+    "any_composite": 27,
+    "runs": [
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            66,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            67,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            68,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            69,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            43,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            44,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            45,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            46,
+            [
+              0,
+              4,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            78,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            79,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            80,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            81,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 12,
+        "distinct": 3,
+        "composite": 8,
+        "events": [
+          [
+            16,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            17,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            18,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            19,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            40,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            41,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            42,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            43,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            46,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            47,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            48,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            49,
+            [
+              0,
+              4,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            12,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            14,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            15,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            35,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            36,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            37,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            38,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            36,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            37,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            38,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            39,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 8,
+        "distinct": 2,
+        "composite": 4,
+        "events": [
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            12,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            21,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            22,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            23,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            24,
+            [
+              0,
+              1,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            20,
+            [
+              0,
+              2,
+              3,
+              5
+            ]
+          ],
+          [
+            21,
+            [
+              0,
+              2,
+              3,
+              5
+            ]
+          ],
+          [
+            22,
+            [
+              0,
+              2,
+              3,
+              5
+            ]
+          ],
+          [
+            23,
+            [
+              0,
+              2,
+              3,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            93,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            94,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            95,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            96,
+            [
+              0,
+              1,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            30,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            31,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            32,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            33,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 8,
+        "distinct": 2,
+        "composite": 4,
+        "events": [
+          [
+            18,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            19,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            20,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            21,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            51,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            52,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            53,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            54,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            3,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            4,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            5,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            6,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            92,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            93,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            94,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            95,
+            [
+              0,
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            18,
+            [
+              0,
+              3,
+              4,
+              5
+            ]
+          ],
+          [
+            19,
+            [
+              0,
+              3,
+              4,
+              5
+            ]
+          ],
+          [
+            20,
+            [
+              0,
+              3,
+              4,
+              5
+            ]
+          ],
+          [
+            21,
+            [
+              0,
+              3,
+              4,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            3,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            4,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            5,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            6,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            66,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            67,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            68,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            69,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 8,
+        "distinct": 2,
+        "composite": 4,
+        "events": [
+          [
+            7,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            8,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            63,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            64,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            65,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            66,
+            [
+              0,
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 8,
+        "distinct": 2,
+        "composite": 4,
+        "events": [
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            12,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            50,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            51,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            52,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            53,
+            [
+              0,
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            6,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            7,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            8,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            7,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            8,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            33,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            34,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            35,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            36,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            29,
+            [
+              0,
+              1,
+              4,
+              5
+            ]
+          ],
+          [
+            30,
+            [
+              0,
+              1,
+              4,
+              5
+            ]
+          ],
+          [
+            31,
+            [
+              0,
+              1,
+              4,
+              5
+            ]
+          ],
+          [
+            32,
+            [
+              0,
+              1,
+              4,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            26,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            27,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            28,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            29,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            29,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            30,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            31,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            32,
+            [
+              0,
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            37,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            38,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            39,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            40,
+            [
+              0,
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            41,
+            [
+              0,
+              4,
+              1,
+              2,
+              5
+            ]
+          ],
+          [
+            42,
+            [
+              0,
+              4,
+              1,
+              2,
+              5
+            ]
+          ],
+          [
+            43,
+            [
+              0,
+              4,
+              1,
+              2,
+              5
+            ]
+          ],
+          [
+            44,
+            [
+              0,
+              4,
+              1,
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            33,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            34,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            35,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            36,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            8,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            28,
+            [
+              0,
+              2,
+              4,
+              5
+            ]
+          ],
+          [
+            29,
+            [
+              0,
+              2,
+              4,
+              5
+            ]
+          ],
+          [
+            30,
+            [
+              0,
+              2,
+              4,
+              5
+            ]
+          ],
+          [
+            31,
+            [
+              0,
+              2,
+              4,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            18,
+            [
+              0,
+              1,
+              4,
+              5
+            ]
+          ],
+          [
+            19,
+            [
+              0,
+              1,
+              4,
+              5
+            ]
+          ],
+          [
+            20,
+            [
+              0,
+              1,
+              4,
+              5
+            ]
+          ],
+          [
+            21,
+            [
+              0,
+              1,
+              4,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            12,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            76,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            77,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            78,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            79,
+            [
+              0,
+              4,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            34,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            35,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            36,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            37,
+            [
+              0,
+              4,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            14,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            15,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            16,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 8,
+        "distinct": 2,
+        "composite": 4,
+        "events": [
+          [
+            72,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            73,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            74,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            75,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            77,
+            [
+              0,
+              1,
+              2,
+              5
+            ]
+          ],
+          [
+            78,
+            [
+              0,
+              1,
+              2,
+              5
+            ]
+          ],
+          [
+            79,
+            [
+              0,
+              1,
+              2,
+              5
+            ]
+          ],
+          [
+            80,
+            [
+              0,
+              1,
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 8,
+        "distinct": 2,
+        "composite": 4,
+        "events": [
+          [
+            38,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            39,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            40,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            41,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            56,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            57,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            58,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            59,
+            [
+              0,
+              3,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 8,
+        "distinct": 2,
+        "composite": 4,
+        "events": [
+          [
+            57,
+            [
+              0,
+              1,
+              4,
+              2,
+              5
+            ]
+          ],
+          [
+            58,
+            [
+              0,
+              1,
+              4,
+              2,
+              5
+            ]
+          ],
+          [
+            59,
+            [
+              0,
+              1,
+              4,
+              2,
+              5
+            ]
+          ],
+          [
+            60,
+            [
+              0,
+              1,
+              4,
+              2,
+              5
+            ]
+          ],
+          [
+            61,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            62,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            63,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            64,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            10,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            12,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            13,
+            [
+              0,
+              1,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 8,
+        "distinct": 2,
+        "composite": 8,
+        "events": [
+          [
+            31,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            32,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            33,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            34,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            83,
+            [
+              0,
+              2,
+              1,
+              5
+            ]
+          ],
+          [
+            84,
+            [
+              0,
+              2,
+              1,
+              5
+            ]
+          ],
+          [
+            85,
+            [
+              0,
+              2,
+              1,
+              5
+            ]
+          ],
+          [
+            86,
+            [
+              0,
+              2,
+              1,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            55,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            56,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            57,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            58,
+            [
+              0,
+              3,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            39,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            40,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            41,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            42,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            27,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            28,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            29,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            30,
+            [
+              0,
+              1,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            31,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            32,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            33,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            34,
+            [
+              0,
+              1,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            37,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            38,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            39,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            40,
+            [
+              0,
+              1,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            14,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            15,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            16,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      }
+    ]
+  },
+  "build=True,recycle=True,compose=False": {
+    "means": {
+      "success": 1.12,
+      "distinct": 0.27,
+      "composite": 0.0
+    },
+    "any_composite": 0,
+    "runs": [
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            66,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            67,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            68,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            69,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            78,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            79,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            80,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            81,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            16,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            17,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            18,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            19,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            12,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            14,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            15,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            35,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            36,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            37,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            38,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            36,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            37,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            38,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            39,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            12,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            30,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            31,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            32,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            33,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            51,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            52,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            53,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            54,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            3,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            4,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            5,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            6,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            3,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            4,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            5,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            6,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 8,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            66,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            67,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            68,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            69,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            70,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            71,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            72,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            73,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            7,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            8,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            12,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            6,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            7,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            8,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            7,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            8,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            33,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            34,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            35,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            36,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            26,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            27,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            28,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            29,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            33,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            34,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            35,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            36,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            8,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            12,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            14,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            15,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            16,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            72,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            73,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            74,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            75,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            38,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            39,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            40,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            41,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            61,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            62,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            63,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            64,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            39,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            40,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            41,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            42,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            14,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            15,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            16,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      }
+    ]
+  },
+  "build=True,recycle=True,compose=True": {
+    "means": {
+      "success": 2.57,
+      "distinct": 0.65,
+      "composite": 1.41
+    },
+    "any_composite": 31,
+    "runs": [
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            66,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            67,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            68,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            69,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            43,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            44,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            45,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            46,
+            [
+              0,
+              4,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            78,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            79,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            80,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            81,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 13,
+        "distinct": 5,
+        "composite": 9,
+        "events": [
+          [
+            16,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            17,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            18,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            19,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            35,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            36,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            37,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            38,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            49,
+            [
+              0,
+              4,
+              3,
+              1,
+              5
+            ]
+          ],
+          [
+            50,
+            [
+              0,
+              4,
+              3,
+              1,
+              5
+            ]
+          ],
+          [
+            51,
+            [
+              0,
+              4,
+              3,
+              1,
+              5
+            ]
+          ],
+          [
+            55,
+            [
+              0,
+              2,
+              4,
+              1,
+              5
+            ]
+          ],
+          [
+            96,
+            [
+              0,
+              2,
+              4,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            12,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            14,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            15,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            35,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            36,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            37,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            38,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            36,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            37,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            38,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            39,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 8,
+        "distinct": 2,
+        "composite": 4,
+        "events": [
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            12,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            16,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            17,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            18,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            19,
+            [
+              0,
+              1,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            20,
+            [
+              0,
+              2,
+              3,
+              5
+            ]
+          ],
+          [
+            21,
+            [
+              0,
+              2,
+              3,
+              5
+            ]
+          ],
+          [
+            22,
+            [
+              0,
+              2,
+              3,
+              5
+            ]
+          ],
+          [
+            23,
+            [
+              0,
+              2,
+              3,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            93,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            94,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            95,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            96,
+            [
+              0,
+              1,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            30,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            31,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            32,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            33,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 8,
+        "distinct": 2,
+        "composite": 4,
+        "events": [
+          [
+            18,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            19,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            20,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            21,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            43,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            44,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            45,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            46,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 8,
+        "distinct": 2,
+        "composite": 4,
+        "events": [
+          [
+            3,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            4,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            5,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            6,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            21,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            22,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            23,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            24,
+            [
+              0,
+              1,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            92,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            93,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            94,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            95,
+            [
+              0,
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            18,
+            [
+              0,
+              3,
+              4,
+              5
+            ]
+          ],
+          [
+            19,
+            [
+              0,
+              3,
+              4,
+              5
+            ]
+          ],
+          [
+            20,
+            [
+              0,
+              3,
+              4,
+              5
+            ]
+          ],
+          [
+            21,
+            [
+              0,
+              3,
+              4,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 8,
+        "distinct": 2,
+        "composite": 4,
+        "events": [
+          [
+            3,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            4,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            5,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            6,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            68,
+            [
+              0,
+              4,
+              1,
+              2,
+              5
+            ]
+          ],
+          [
+            69,
+            [
+              0,
+              4,
+              1,
+              2,
+              5
+            ]
+          ],
+          [
+            70,
+            [
+              0,
+              4,
+              1,
+              2,
+              5
+            ]
+          ],
+          [
+            71,
+            [
+              0,
+              4,
+              1,
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 8,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            66,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            67,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            68,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            69,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            70,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            71,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            72,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            73,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            7,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            8,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 8,
+        "distinct": 2,
+        "composite": 4,
+        "events": [
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            12,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            45,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            46,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            47,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            48,
+            [
+              0,
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            6,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            7,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            8,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            7,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            8,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            33,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            34,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            35,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            36,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            29,
+            [
+              0,
+              1,
+              4,
+              5
+            ]
+          ],
+          [
+            30,
+            [
+              0,
+              1,
+              4,
+              5
+            ]
+          ],
+          [
+            31,
+            [
+              0,
+              1,
+              4,
+              5
+            ]
+          ],
+          [
+            32,
+            [
+              0,
+              1,
+              4,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 8,
+        "distinct": 2,
+        "composite": 4,
+        "events": [
+          [
+            26,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            27,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            28,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            29,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            48,
+            [
+              0,
+              1,
+              2,
+              5
+            ]
+          ],
+          [
+            49,
+            [
+              0,
+              1,
+              2,
+              5
+            ]
+          ],
+          [
+            50,
+            [
+              0,
+              1,
+              2,
+              5
+            ]
+          ],
+          [
+            51,
+            [
+              0,
+              1,
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            29,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            30,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            31,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            32,
+            [
+              0,
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            37,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            38,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            39,
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          [
+            40,
+            [
+              0,
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            41,
+            [
+              0,
+              4,
+              1,
+              2,
+              5
+            ]
+          ],
+          [
+            42,
+            [
+              0,
+              4,
+              1,
+              2,
+              5
+            ]
+          ],
+          [
+            43,
+            [
+              0,
+              4,
+              1,
+              2,
+              5
+            ]
+          ],
+          [
+            44,
+            [
+              0,
+              4,
+              1,
+              2,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 12,
+        "distinct": 3,
+        "composite": 8,
+        "events": [
+          [
+            33,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            34,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            35,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            36,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            41,
+            [
+              0,
+              4,
+              1,
+              5
+            ]
+          ],
+          [
+            42,
+            [
+              0,
+              4,
+              1,
+              5
+            ]
+          ],
+          [
+            43,
+            [
+              0,
+              4,
+              1,
+              5
+            ]
+          ],
+          [
+            44,
+            [
+              0,
+              4,
+              1,
+              5
+            ]
+          ],
+          [
+            83,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            84,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            85,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            86,
+            [
+              0,
+              3,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            8,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            9,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            28,
+            [
+              0,
+              2,
+              4,
+              5
+            ]
+          ],
+          [
+            29,
+            [
+              0,
+              2,
+              4,
+              5
+            ]
+          ],
+          [
+            30,
+            [
+              0,
+              2,
+              4,
+              5
+            ]
+          ],
+          [
+            31,
+            [
+              0,
+              2,
+              4,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            18,
+            [
+              0,
+              1,
+              4,
+              5
+            ]
+          ],
+          [
+            19,
+            [
+              0,
+              1,
+              4,
+              5
+            ]
+          ],
+          [
+            20,
+            [
+              0,
+              1,
+              4,
+              5
+            ]
+          ],
+          [
+            21,
+            [
+              0,
+              1,
+              4,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            10,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            12,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            76,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            77,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            78,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            79,
+            [
+              0,
+              4,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            34,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            35,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            36,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            37,
+            [
+              0,
+              4,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 8,
+        "distinct": 2,
+        "composite": 4,
+        "events": [
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            14,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            15,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            16,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            47,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            48,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            49,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            50,
+            [
+              0,
+              4,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            72,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            73,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            74,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            75,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 8,
+        "distinct": 2,
+        "composite": 4,
+        "events": [
+          [
+            38,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            39,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            40,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            41,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            49,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            50,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            51,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            52,
+            [
+              0,
+              3,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 12,
+        "distinct": 3,
+        "composite": 8,
+        "events": [
+          [
+            57,
+            [
+              0,
+              1,
+              4,
+              2,
+              5
+            ]
+          ],
+          [
+            58,
+            [
+              0,
+              1,
+              4,
+              2,
+              5
+            ]
+          ],
+          [
+            59,
+            [
+              0,
+              1,
+              4,
+              2,
+              5
+            ]
+          ],
+          [
+            60,
+            [
+              0,
+              1,
+              4,
+              2,
+              5
+            ]
+          ],
+          [
+            71,
+            [
+              0,
+              4,
+              3,
+              5
+            ]
+          ],
+          [
+            72,
+            [
+              0,
+              4,
+              3,
+              5
+            ]
+          ],
+          [
+            73,
+            [
+              0,
+              4,
+              3,
+              5
+            ]
+          ],
+          [
+            74,
+            [
+              0,
+              4,
+              3,
+              5
+            ]
+          ],
+          [
+            89,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            90,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            91,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            92,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 8,
+        "distinct": 2,
+        "composite": 4,
+        "events": [
+          [
+            10,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            11,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            12,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            13,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            25,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            26,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            27,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            28,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 8,
+        "distinct": 2,
+        "composite": 8,
+        "events": [
+          [
+            31,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            32,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            33,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            34,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            72,
+            [
+              0,
+              2,
+              1,
+              5
+            ]
+          ],
+          [
+            73,
+            [
+              0,
+              2,
+              1,
+              5
+            ]
+          ],
+          [
+            74,
+            [
+              0,
+              2,
+              1,
+              5
+            ]
+          ],
+          [
+            75,
+            [
+              0,
+              2,
+              1,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            55,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            56,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            57,
+            [
+              0,
+              3,
+              5
+            ]
+          ],
+          [
+            58,
+            [
+              0,
+              3,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 0,
+        "events": [
+          [
+            39,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            40,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            41,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            42,
+            [
+              0,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            27,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            28,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            29,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            30,
+            [
+              0,
+              1,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            31,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            32,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            33,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            34,
+            [
+              0,
+              1,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 4,
+        "distinct": 1,
+        "composite": 4,
+        "events": [
+          [
+            37,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            38,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            39,
+            [
+              0,
+              1,
+              5
+            ]
+          ],
+          [
+            40,
+            [
+              0,
+              1,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 8,
+        "distinct": 2,
+        "composite": 4,
+        "events": [
+          [
+            13,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            14,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            15,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            16,
+            [
+              0,
+              5
+            ]
+          ],
+          [
+            66,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            67,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            68,
+            [
+              0,
+              4,
+              5
+            ]
+          ],
+          [
+            69,
+            [
+              0,
+              4,
+              5
+            ]
+          ]
+        ]
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      },
+      {
+        "success": 0,
+        "distinct": 0,
+        "composite": 0,
+        "events": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+[
+  {
+    "script": "experiments/idos_rte_v102/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "15b0db79f0364e0f43de81066caa1f39822d93f8015fd3a58af79ba8b523227c",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v103/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "2fcecea67cc244551da704e35b210f45cfc0db52190d4bf2a274e98b89317043",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v104/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "a71bb8de98b0224f9bb642d14d85b91686cff594e640bafb1685bcaacf598d9b",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v107/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "2eadeb878b78d1620f5c0e99e8e2d141deddd2d7333197cb5e13ade7ea786857",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v108/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "e00cb2c9f2df2ea9dda9c584726722ff6d0699c084e6da61aa35bad4896882dc",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v109/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "1e2b35dc60b3d73adc148e46f4dc49a6cd70065edbb321a416c0228379128265",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v110/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "1e4dd96559a879bcbfb6c2df6bf0ce82be2a6b6638ba071a73354ab934764e21",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v111/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "a9350e9b4bf1d51748cb881a29045d2cd282b95ce967145dc45646dc74b8ee6b",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v112/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "4112b3c124e81d575ac9f148b012888ad54ced1eeda49b47a51b1286ca42f4c5",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v113/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "996f3c5c48520c4475c7e1268f2c958c850770de04f06e804e9a53efdd2dc27e",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v114/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "6a7c59018a9b8f7f688a341c1898240e3ff721c989130dfd9f6581511f5404db",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v115/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "b2448a8c8a8dba7af31424c5ad8c4ae9a3f9bc3c6e19cfeee20dba6a9fbc1a92",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v116/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "6745f1943e9ee162330dbc7cafc4453255f75c2ccd617424ba36a5b873c7d57e",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v118/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "897663c658969fccbfffbf44bcb0064c8e1c8590b296579eda65ef0e314c140a",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v119/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "8ff8f22631579be038078e8f783d41e92342253b33dfefff2976cdf7a07700a4",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v120/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "16bc7afcfb1bdb8c093d788b341ce02fe4d8a68830f36ca8c377dfd79eff525f",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v125/prototype.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "fa23f60f9acfcd11c2a96b542942ea2ea1d5e74c0068ca02fd6481b68ee85ffc",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v126/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "a002d20e02e593914e6a848285453c37490b1a48dec0fc934a68a89b4751f0de",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v127/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "3f0e88410483572a9dcbc33a6378663ade787093685f36be325d30dd066fc425",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v128/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "fdac0cde3d919327b8a0706cdc473ea884d394d8fa0a015cedc0ee81328b31d8",
+    "previous_record_matches": true
+  },
+  {
+    "script": "experiments/idos_rte_v129/experiment.py",
+    "returncode": 0,
+    "identical": true,
+    "sha256": "9700ed3545273983726b32a70119c3179e6135a95e428e0983ee4443f8fd49f4",
+    "previous_record_matches": true
+  }
+]

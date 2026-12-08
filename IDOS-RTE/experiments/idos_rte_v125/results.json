@@ -1,0 +1,748 @@
+{
+  "full": {
+    "events": [
+      {
+        "t": 0,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 3,
+          "fiber": 1,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 0,
+        "actor": "B",
+        "input": "fiber",
+        "output": "bridge",
+        "world": {
+          "raw": 3,
+          "fiber": 0,
+          "bridge": 1,
+          "signal": 0
+        }
+      },
+      {
+        "t": 0,
+        "actor": "C",
+        "input": "bridge",
+        "output": "signal",
+        "world": {
+          "raw": 3,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 1
+        }
+      },
+      {
+        "t": 0,
+        "actor": "A",
+        "input": "signal",
+        "output": "raw",
+        "world": {
+          "raw": 4,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 1,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 3,
+          "fiber": 1,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 1,
+        "actor": "B",
+        "input": "fiber",
+        "output": "bridge",
+        "world": {
+          "raw": 3,
+          "fiber": 0,
+          "bridge": 1,
+          "signal": 0
+        }
+      },
+      {
+        "t": 1,
+        "actor": "C",
+        "input": "bridge",
+        "output": "signal",
+        "world": {
+          "raw": 3,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 1
+        }
+      },
+      {
+        "t": 1,
+        "actor": "A",
+        "input": "signal",
+        "output": "raw",
+        "world": {
+          "raw": 4,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 2,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 3,
+          "fiber": 1,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 2,
+        "actor": "B",
+        "input": "fiber",
+        "output": "bridge",
+        "world": {
+          "raw": 3,
+          "fiber": 0,
+          "bridge": 1,
+          "signal": 0
+        }
+      },
+      {
+        "t": 2,
+        "actor": "C",
+        "input": "bridge",
+        "output": "signal",
+        "world": {
+          "raw": 3,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 1
+        }
+      },
+      {
+        "t": 2,
+        "actor": "A",
+        "input": "signal",
+        "output": "raw",
+        "world": {
+          "raw": 4,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 3,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 3,
+          "fiber": 1,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 3,
+        "actor": "B",
+        "input": "fiber",
+        "output": "bridge",
+        "world": {
+          "raw": 3,
+          "fiber": 0,
+          "bridge": 1,
+          "signal": 0
+        }
+      },
+      {
+        "t": 3,
+        "actor": "C",
+        "input": "bridge",
+        "output": "signal",
+        "world": {
+          "raw": 3,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 1
+        }
+      },
+      {
+        "t": 3,
+        "actor": "A",
+        "input": "signal",
+        "output": "raw",
+        "world": {
+          "raw": 4,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 4,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 3,
+          "fiber": 1,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 4,
+        "actor": "B",
+        "input": "fiber",
+        "output": "bridge",
+        "world": {
+          "raw": 3,
+          "fiber": 0,
+          "bridge": 1,
+          "signal": 0
+        }
+      },
+      {
+        "t": 4,
+        "actor": "C",
+        "input": "bridge",
+        "output": "signal",
+        "world": {
+          "raw": 3,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 1
+        }
+      },
+      {
+        "t": 4,
+        "actor": "A",
+        "input": "signal",
+        "output": "raw",
+        "world": {
+          "raw": 4,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 5,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 3,
+          "fiber": 1,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 5,
+        "actor": "B",
+        "input": "fiber",
+        "output": "bridge",
+        "world": {
+          "raw": 3,
+          "fiber": 0,
+          "bridge": 1,
+          "signal": 0
+        }
+      },
+      {
+        "t": 5,
+        "actor": "C",
+        "input": "bridge",
+        "output": "signal",
+        "world": {
+          "raw": 3,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 1
+        }
+      },
+      {
+        "t": 5,
+        "actor": "A",
+        "input": "signal",
+        "output": "raw",
+        "world": {
+          "raw": 4,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 6,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 3,
+          "fiber": 1,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 6,
+        "actor": "B",
+        "input": "fiber",
+        "output": "bridge",
+        "world": {
+          "raw": 3,
+          "fiber": 0,
+          "bridge": 1,
+          "signal": 0
+        }
+      },
+      {
+        "t": 6,
+        "actor": "C",
+        "input": "bridge",
+        "output": "signal",
+        "world": {
+          "raw": 3,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 1
+        }
+      },
+      {
+        "t": 6,
+        "actor": "A",
+        "input": "signal",
+        "output": "raw",
+        "world": {
+          "raw": 4,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 7,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 3,
+          "fiber": 1,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 7,
+        "actor": "B",
+        "input": "fiber",
+        "output": "bridge",
+        "world": {
+          "raw": 3,
+          "fiber": 0,
+          "bridge": 1,
+          "signal": 0
+        }
+      },
+      {
+        "t": 7,
+        "actor": "C",
+        "input": "bridge",
+        "output": "signal",
+        "world": {
+          "raw": 3,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 1
+        }
+      },
+      {
+        "t": 7,
+        "actor": "A",
+        "input": "signal",
+        "output": "raw",
+        "world": {
+          "raw": 4,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 0
+        }
+      }
+    ],
+    "counts": {
+      "A": 16,
+      "B": 8,
+      "C": 8
+    },
+    "final": {
+      "raw": 4,
+      "fiber": 0,
+      "bridge": 0,
+      "signal": 0
+    }
+  },
+  "no_A": {
+    "events": [],
+    "counts": {
+      "A": 0,
+      "B": 0,
+      "C": 0
+    },
+    "final": {
+      "raw": 4,
+      "fiber": 0,
+      "bridge": 0,
+      "signal": 0
+    }
+  },
+  "no_B": {
+    "events": [
+      {
+        "t": 0,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 3,
+          "fiber": 1,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 1,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 2,
+          "fiber": 2,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 2,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 1,
+          "fiber": 3,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 3,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 0,
+          "fiber": 4,
+          "bridge": 0,
+          "signal": 0
+        }
+      }
+    ],
+    "counts": {
+      "A": 4,
+      "B": 0,
+      "C": 0
+    },
+    "final": {
+      "raw": 0,
+      "fiber": 4,
+      "bridge": 0,
+      "signal": 0
+    }
+  },
+  "no_C": {
+    "events": [
+      {
+        "t": 0,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 3,
+          "fiber": 1,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 0,
+        "actor": "B",
+        "input": "fiber",
+        "output": "bridge",
+        "world": {
+          "raw": 3,
+          "fiber": 0,
+          "bridge": 1,
+          "signal": 0
+        }
+      },
+      {
+        "t": 1,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 2,
+          "fiber": 1,
+          "bridge": 1,
+          "signal": 0
+        }
+      },
+      {
+        "t": 1,
+        "actor": "B",
+        "input": "fiber",
+        "output": "bridge",
+        "world": {
+          "raw": 2,
+          "fiber": 0,
+          "bridge": 2,
+          "signal": 0
+        }
+      },
+      {
+        "t": 2,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 1,
+          "fiber": 1,
+          "bridge": 2,
+          "signal": 0
+        }
+      },
+      {
+        "t": 2,
+        "actor": "B",
+        "input": "fiber",
+        "output": "bridge",
+        "world": {
+          "raw": 1,
+          "fiber": 0,
+          "bridge": 3,
+          "signal": 0
+        }
+      },
+      {
+        "t": 3,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 0,
+          "fiber": 1,
+          "bridge": 3,
+          "signal": 0
+        }
+      },
+      {
+        "t": 3,
+        "actor": "B",
+        "input": "fiber",
+        "output": "bridge",
+        "world": {
+          "raw": 0,
+          "fiber": 0,
+          "bridge": 4,
+          "signal": 0
+        }
+      }
+    ],
+    "counts": {
+      "A": 4,
+      "B": 4,
+      "C": 0
+    },
+    "final": {
+      "raw": 0,
+      "fiber": 0,
+      "bridge": 4,
+      "signal": 0
+    }
+  },
+  "no_feedback": {
+    "events": [
+      {
+        "t": 0,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 3,
+          "fiber": 1,
+          "bridge": 0,
+          "signal": 0
+        }
+      },
+      {
+        "t": 0,
+        "actor": "B",
+        "input": "fiber",
+        "output": "bridge",
+        "world": {
+          "raw": 3,
+          "fiber": 0,
+          "bridge": 1,
+          "signal": 0
+        }
+      },
+      {
+        "t": 0,
+        "actor": "C",
+        "input": "bridge",
+        "output": "signal",
+        "world": {
+          "raw": 3,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 1
+        }
+      },
+      {
+        "t": 1,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 2,
+          "fiber": 1,
+          "bridge": 0,
+          "signal": 1
+        }
+      },
+      {
+        "t": 1,
+        "actor": "B",
+        "input": "fiber",
+        "output": "bridge",
+        "world": {
+          "raw": 2,
+          "fiber": 0,
+          "bridge": 1,
+          "signal": 1
+        }
+      },
+      {
+        "t": 1,
+        "actor": "C",
+        "input": "bridge",
+        "output": "signal",
+        "world": {
+          "raw": 2,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 2
+        }
+      },
+      {
+        "t": 2,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 1,
+          "fiber": 1,
+          "bridge": 0,
+          "signal": 2
+        }
+      },
+      {
+        "t": 2,
+        "actor": "B",
+        "input": "fiber",
+        "output": "bridge",
+        "world": {
+          "raw": 1,
+          "fiber": 0,
+          "bridge": 1,
+          "signal": 2
+        }
+      },
+      {
+        "t": 2,
+        "actor": "C",
+        "input": "bridge",
+        "output": "signal",
+        "world": {
+          "raw": 1,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 3
+        }
+      },
+      {
+        "t": 3,
+        "actor": "A",
+        "input": "raw",
+        "output": "fiber",
+        "world": {
+          "raw": 0,
+          "fiber": 1,
+          "bridge": 0,
+          "signal": 3
+        }
+      },
+      {
+        "t": 3,
+        "actor": "B",
+        "input": "fiber",
+        "output": "bridge",
+        "world": {
+          "raw": 0,
+          "fiber": 0,
+          "bridge": 1,
+          "signal": 3
+        }
+      },
+      {
+        "t": 3,
+        "actor": "C",
+        "input": "bridge",
+        "output": "signal",
+        "world": {
+          "raw": 0,
+          "fiber": 0,
+          "bridge": 0,
+          "signal": 4
+        }
+      }
+    ],
+    "counts": {
+      "A": 4,
+      "B": 4,
+      "C": 4
+    },
+    "final": {
+      "raw": 0,
+      "fiber": 0,
+      "bridge": 0,
+      "signal": 4
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "recursive": {
+    "orders": 120,
+    "final_sizes": [
+      6
+    ],
+    "reaches_f": 120,
+    "example": {
+      "world": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f"
+      ],
+      "trace": [
+        {
+          "actor": "A",
+          "requires": [
+            "a"
+          ],
+          "creates": "b"
+        },
+        {
+          "actor": "B",
+          "requires": [
+            "b"
+          ],
+          "creates": "c"
+        },
+        {
+          "actor": "C",
+          "requires": [
+            "a",
+            "c"
+          ],
+          "creates": "d"
+        },
+        {
+          "actor": "A",
+          "requires": [
+            "d"
+          ],
+          "creates": "e"
+        },
+        {
+          "actor": "B",
+          "requires": [
+            "c",
+            "e"
+          ],
+          "creates": "f"
+        }
+      ]
+    }
+  },
+  "initial_only": {
+    "orders": 120,
+    "final_sizes": [
+      2
+    ],
+    "reaches_f": 0,
+    "example": {
+      "world": [
+        "a",
+        "b"
+      ],
+      "trace": [
+        {
+          "actor": "A",
+          "requires": [
+            "a"
+          ],
+          "creates": "b"
+        }
+      ]
+    }
+  },
+  "without_B": {
+    "orders": 120,
+    "final_sizes": [
+      2
+    ],
+    "reaches_f": 0,
+    "example": {
+      "world": [
+        "a",
+        "b"
+      ],
+      "trace": [
+        {
+          "actor": "A",
+          "requires": [
+            "a"
+          ],
+          "creates": "b"
+        }
+      ]
+    }
+  }
+}
