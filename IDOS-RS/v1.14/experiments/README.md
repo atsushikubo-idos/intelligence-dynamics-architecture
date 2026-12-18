@@ -1,0 +1,24 @@
+# IDOS-RS 1.12 | When to Recalibrate in Shared Load Balancing
+Atsushi Kubo, 17 December 2026. Research release candidate for the v1.11 experiment. Offline synthetic study only. No hardware interface or human data.
+
+## Reproduction
+Python 3.12.16 on Linux x86_64, NumPy 2.3.5. From the unpacked directory, with Python assertions enabled:
+
+    python -m pip install -r requirements.txt
+    python reproduce.py
+
+This runs the simulations in temporary storage. It compares the included numeric tables and samples with tolerance 1e-6. Different numerical libraries can alter borderline decisions. For working files run run.py, stress.py, analyze.py and recovery.py in that order with Python. These overwrite the CSV and sample files. The first two also create intermediate arrays under _tmp. No external data are fetched. Set OPENBLAS_NUM_THREADS=1 for the tested configuration.
+
+## Provenance
+v110.py is the original study.py of IDOS-RS v1.10. It supplies the 48-block input generator, linear dynamics, regression and structural review. Its standalone main is a separate pilot and is not needed. reference_transition.py comes unchanged from atsushikubo-idos/intelligence-dynamics-architecture, d08d1c8602a47a16b17e277f8eeb5c3af7f835ca, implementation/discovery_architecture/reference_transition.py. LICENSE-upstream.txt is the original repository code license. The new experiments are implemented in run.py and stress.py. AI-assisted code and analysis. No independent reproduction, no validation of dynamic kan.
+
+## Data dictionary
+- scores.csv (561 rows) records seed-batch means. Each row covers 512 trajectories. Main seeds 201–203. Seeds are reused across conditions and policies, including sensitivity runs. Integrated tilt is the mean of 48 block RMS endpoint angles, in degrees. Effort averages the block RMS partner torque, Nm. Remaining is the percent with budget before j, updated is the percent adopting at or after j, second_deg covers j through j+5 inclusive. These are undefined (nan) without a second change or a budget-based policy. Switches count genuine changes in the history rule's preferred trigger starting at block 6, even when no requests remain. Zeros elsewhere are placeholders.
+- stress.csv (156 rows) uses seeds 401–402 and 13 policies. after2 uses the same six-block window for every policy. contrasts.csv compares mean angle for history minus each comparator at the standard settings only. Negative favors history. Paired percentile intervals use 2,000 resamples of entire trajectory indices within each scenario. They describe synthetic variation only. No adjustment for multiple comparisons.
+- recovery.csv compares an actual trajectory with a shadow in which the pre-j mapping is held from j onwards, using the same exogenous inputs. Requests in the shadow are ignored for scoring. The hidden j is used by the evaluator only. Count positive/negative changes beyond 1e-9 degree in mean block RMS through block 47; this is a numerical tolerance, not a practical threshold. Improvements and harm counts use all trajectories. Difference is shadow minus actual. Check that pre-change angles and the angle at j match. The audit uses inspect to insert the freeze into the local engine and runs that trusted source in memory.
+- sample_CASE.npz stores the first eight trajectories from seed 201. i and j are scheduled sensor changes (inactive in stable and gain). r axes are policy in run.MODES order, trajectory, block (0–47), then [RMS endpoint angle, RMS partner torque, request, adoption, history prefers effort, correlation, observed angle RMS in radians, observed effort RMS]. Preference is a diagnostic on every policy. First six entries are placeholders.
+- The formal review checks readiness for each distinct prior mapping ID among adopted candidates by block. Distinct identifiers are supplied by design. It cannot certify evidence independence. It does not authorize robot motion.
+
+## Conditions
+stable has no change. change has the two sensor changes. gain varies partner feedback only. both combines sensor and gain changes. noisy has high effort noise throughout and both sensor changes, with constant gain. mixed adds high effort noise from the high-to-low gain transition until gain resets. burst adds one unit of effort measurement offset at that transition. coincident moves the high-to-low transition to j without raising noise. bias negates the external reference signal before additive noise from i to j-1 under both.
+Stress mixed repeats with new seeds. async draws effort-noise onset uniformly at blocks 8–35 and end at 38–46 independently of gain. lead and lag shift the onset to five blocks before or after the high-to-low transition and use the independently drawn end. reverse uses async noise and swaps the two gain levels. random_angle raises angle noise tenfold on the independent interval with nominal effort noise.

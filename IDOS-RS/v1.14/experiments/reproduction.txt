@@ -1,0 +1,23 @@
+stable 2 1.75
+change 2 1.75
+gain 2 1.75
+both 2 1.75
+noisy 2 1.75
+mixed 2 1.75
+burst 2 1.75
+coincident 2 1.75
+bias 2 1.75
+both 1 1.75
+both 3 1.75
+both 2 1.5
+both 2 2.0
+mixed 1 1.75
+mixed 3 1.75
+mixed 2 1.5
+mixed 2 2.0
+Structural and physical checks passed
+scores 561 rows OK
+stress 156 rows OK
+contrasts 162 rows OK
+recovery 76 rows OK
+Samples OK

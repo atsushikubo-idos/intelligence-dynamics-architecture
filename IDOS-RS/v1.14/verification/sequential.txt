@@ -1,0 +1,9 @@
+stable 384 block comparisons OK
+change 384 block comparisons OK
+gain 384 block comparisons OK
+both 384 block comparisons OK
+noisy 384 block comparisons OK
+mixed 384 block comparisons OK
+burst 384 block comparisons OK
+coincident 384 block comparisons OK
+bias 384 block comparisons OK
